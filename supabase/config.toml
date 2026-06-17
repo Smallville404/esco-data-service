@@ -1,0 +1,16 @@
+project_id = "REPLACE_ESCO_DATASERVICE_SUPABASE_REF"
+
+[functions.share-preview]
+verify_jwt = false
+
+[functions.dakazina-webhook]
+verify_jwt = false
+
+[functions.kuntanii-webhook]
+verify_jwt = false
+
+[functions.external-api-cron]
+verify_jwt = false
+
+[functions.check-external-order-status]
+verify_jwt = false

@@ -1,0 +1,672 @@
+/* Public storefront night mode — scoped to .storefront-night */
+
+.dataverse-widget-container.storefront-night {
+  --sf-bg: #0b1220;
+  --sf-surface: #151d2e;
+  --sf-surface-2: #1e293b;
+  --sf-border: #334155;
+  --sf-text: #f1f5f9;
+  --sf-text-muted: #94a3b8;
+  --sf-header-bg: rgba(11, 18, 32, 0.94);
+  --sf-header-text: #f1f5f9;
+  --sf-header-widget-bg: #334155;
+  --qs-step-bg: #1e293b;
+  --qs-step-border: #334155;
+  background-color: var(--sf-bg) !important;
+  color: var(--sf-text);
+}
+
+.dataverse-widget-container.storefront-night .custom-header {
+  background: var(--sf-header-bg) !important;
+  border-bottom-color: var(--sf-border) !important;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35) !important;
+}
+
+.dataverse-widget-container.storefront-night .brand-name {
+  color: var(--sf-header-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .need-help-widget {
+  background: var(--sf-header-widget-bg) !important;
+  color: var(--sf-header-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-theme-toggle {
+  background: var(--sf-header-widget-bg) !important;
+  color: var(--sf-header-text) !important;
+  border: 1px solid var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-theme-toggle:hover {
+  border-color: var(--theme-primary) !important;
+  color: var(--theme-primary) !important;
+}
+
+.dataverse-widget-container .storefront-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+  background: #f1f5f9;
+  color: #475569;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.dataverse-widget-container .storefront-theme-toggle:hover {
+  border-color: var(--theme-primary);
+  color: var(--theme-primary);
+}
+
+.dataverse-widget-container.storefront-night .storefront-error-card {
+  background: var(--sf-surface) !important;
+  border-color: var(--sf-border) !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-error-card h1 {
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-error-card p {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .tabs-nav {
+  background: var(--sf-surface) !important;
+  border-color: var(--sf-border) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
+}
+
+.dataverse-widget-container.storefront-night .tab-link {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .tab-link:not(.active):hover {
+  color: var(--sf-text) !important;
+  background: var(--sf-surface-2) !important;
+}
+
+.dataverse-widget-container.storefront-night .network-card.network-card--compact {
+  background: var(--sf-surface) !important;
+  border-color: var(--sf-border) !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3) !important;
+}
+
+.dataverse-widget-container.storefront-night .network-card--compact .network-icon-wrap {
+  background: var(--sf-surface-2) !important;
+}
+
+.dataverse-widget-container.storefront-night .network-card--compact .network-title {
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .network-card--compact .network-price-range {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .out-of-stock-badge {
+  background: #475569 !important;
+  color: #e2e8f0 !important;
+}
+
+.dataverse-widget-container.storefront-night .bundles-hint,
+.dataverse-widget-container.storefront-night .storefront-empty-hint {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .quick-order-search,
+.dataverse-widget-container.storefront-night .quick-order-history,
+.dataverse-widget-container.storefront-night .quick-order-empty,
+.dataverse-widget-container.storefront-night .quick-order-alert,
+.dataverse-widget-container.storefront-night .quick-order-card {
+  background: var(--sf-surface) !important;
+  border-color: var(--sf-border) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
+}
+
+.dataverse-widget-container.storefront-night .quick-order-search__label,
+.dataverse-widget-container.storefront-night .quick-order-history__head h3,
+.dataverse-widget-container.storefront-night .quick-order-card__id,
+.dataverse-widget-container.storefront-night .quick-order-card__product-name,
+.dataverse-widget-container.storefront-night .quick-order-empty h3 {
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .quick-order-lookup__hint,
+.dataverse-widget-container.storefront-night .quick-order-history__head p,
+.dataverse-widget-container.storefront-night .quick-order-empty p,
+.dataverse-widget-container.storefront-night .quick-order-card__meta-item {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .quick-order-search__input {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .quick-order-history__head {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night .quick-order-row {
+  border-bottom-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night .quick-order-row__label {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .quick-order-row__value,
+.dataverse-widget-container.storefront-night .quick-order-row__id,
+.dataverse-widget-container.storefront-night .quick-order-row__product,
+.dataverse-widget-container.storefront-night .quick-order-row__details {
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .quick-order-card__expand {
+  background: var(--sf-surface-2) !important;
+  border-top-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night .quick-order-action--details {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .history-form,
+.dataverse-widget-container.storefront-night .orders-table-wrapper,
+.dataverse-widget-container.storefront-night #tab-products .products-sidebar-widget,
+.dataverse-widget-container.storefront-night #tab-products .product-card-item,
+.dataverse-widget-container.storefront-night #no-products-found {
+  background: var(--sf-surface) !important;
+  border-color: var(--sf-border) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
+}
+
+.dataverse-widget-container.storefront-night .form-label {
+  color: #cbd5e1 !important;
+}
+
+.dataverse-widget-container.storefront-night .form-input,
+.dataverse-widget-container.storefront-night .form-select {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .form-input::placeholder {
+  color: #64748b !important;
+}
+
+.dataverse-widget-container.storefront-night .afa-phone-prefix {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .form-input-readonly {
+  background: var(--sf-surface) !important;
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .orders-table th {
+  background: var(--sf-surface-2) !important;
+  color: var(--sf-text-muted) !important;
+  border-bottom-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night .orders-table td {
+  color: #cbd5e1 !important;
+  border-bottom-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night .community-strip {
+  border-top-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night .btn-community {
+  background: var(--sf-surface) !important;
+  border-color: var(--sf-border) !important;
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .btn-community:hover {
+  background: var(--sf-surface-2) !important;
+}
+
+.dataverse-widget-container.storefront-night #tab-products .product-title {
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night #tab-products .product-brief,
+.dataverse-widget-container.storefront-night #tab-products .product-rating {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night #tab-products .products-sidebar-widget h4,
+.dataverse-widget-container.storefront-night #tab-products .products-sidebar-title {
+  color: var(--sf-text) !important;
+  border-bottom-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night #tab-products .category-filter-list li,
+.dataverse-widget-container.storefront-night #tab-products .stock-filter-list li {
+  color: #cbd5e1 !important;
+}
+
+.dataverse-widget-container.storefront-night #tab-products .category-filter-list li:hover,
+.dataverse-widget-container.storefront-night #tab-products .stock-filter-list li:hover {
+  background: var(--sf-surface-2) !important;
+}
+
+.dataverse-widget-container.storefront-night #tab-products .quick-tag-btn {
+  background: var(--sf-surface) !important;
+  border-color: var(--sf-border) !important;
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night #tab-products .quick-tag-btn:hover {
+  border-color: var(--theme-primary) !important;
+  color: var(--theme-primary) !important;
+}
+
+.dataverse-widget-container.storefront-night #tab-products .quick-tag-btn.active {
+  color: #fff !important;
+}
+
+/* Purchase dialog */
+.dataverse-widget-container.storefront-night .dialog-overlay {
+  background: rgba(2, 6, 23, 0.72) !important;
+}
+
+.dataverse-widget-container.storefront-night .dialog-content {
+  background: var(--sf-surface) !important;
+  box-shadow: 0 -8px 40px rgba(0, 0, 0, 0.45) !important;
+}
+
+.dataverse-widget-container.storefront-night .dialog-title,
+.dataverse-widget-container.storefront-night .dialog-visual h3,
+.dataverse-widget-container.storefront-night .otp-visual h3 {
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .dialog-close-btn {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .dialog-close-btn:hover {
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .form-field-group-title,
+.dataverse-widget-container.storefront-night .otp-step-subtitle,
+.dataverse-widget-container.storefront-night .btn-text-back {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .dialog-footer {
+  background: var(--sf-surface) !important;
+  border-top-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night .price-card--footer {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night .price-label,
+.dataverse-widget-container.storefront-night .price-currency {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .price-amount.is-placeholder {
+  color: #64748b !important;
+}
+
+.dataverse-widget-container.storefront-night .step-indicator .step-label {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .step-indicator:not(.active) .step-circle {
+  background: var(--sf-surface-2) !important;
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .step-connector {
+  background: var(--sf-border) !important;
+}
+
+/* Override #dialogOverlay light-only locks (higher specificity than base quick-storefront.css) */
+.dataverse-widget-container.storefront-night #dialogOverlay .payment-steps {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night #dialogOverlay .form-label {
+  color: #cbd5e1 !important;
+}
+
+.dataverse-widget-container.storefront-night #dialogOverlay .form-input,
+.dataverse-widget-container.storefront-night #dialogOverlay .form-select {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+  color: var(--sf-text) !important;
+  -webkit-text-fill-color: var(--sf-text) !important;
+  color-scheme: dark;
+}
+
+.dataverse-widget-container.storefront-night #dialogOverlay .form-input::placeholder,
+.dataverse-widget-container.storefront-night #dialogOverlay .form-select::placeholder {
+  color: #64748b !important;
+  -webkit-text-fill-color: #64748b !important;
+  opacity: 1;
+}
+
+.dataverse-widget-container.storefront-night #dialogOverlay .form-input:focus,
+.dataverse-widget-container.storefront-night #dialogOverlay .form-select:focus {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--theme-primary) !important;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--theme-primary) 22%, transparent) !important;
+}
+
+.dataverse-widget-container.storefront-night #dialogOverlay .form-input-readonly {
+  background: var(--sf-surface) !important;
+  color: var(--sf-text-muted) !important;
+  -webkit-text-fill-color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night #dialogOverlay .dialog-product-summary {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night #dialogOverlay .dialog-product-summary__label {
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night #dialogOverlay .dialog-product-summary__hint {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night #dialogOverlay .step-indicator.active .step-label {
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .beneficiary-confirm {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+  color: #cbd5e1 !important;
+}
+
+.dataverse-widget-container.storefront-night .number-confirmation-warning {
+  background: rgba(245, 158, 11, 0.12) !important;
+  border-left-color: #f59e0b !important;
+  color: #fcd34d !important;
+}
+
+.dataverse-widget-container.storefront-night .otp-icon-wrapper {
+  background: var(--sf-surface-2) !important;
+}
+
+.dataverse-widget-container.storefront-night .dialog-overlay .otp-input,
+.dataverse-widget-container.storefront-night #dialogOverlay .otp-input {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .dialog-overlay .otp-input.filled,
+.dataverse-widget-container.storefront-night #dialogOverlay .otp-input.filled {
+  background: #0f172a !important;
+}
+
+.dataverse-widget-container.storefront-night .dialog-cancel-link {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-plan-grid__title,
+.dataverse-widget-container.storefront-night .storefront-plan-grid__subtitle {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-plan-card {
+  background: var(--sf-surface-2) !important;
+  border-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-plan-card:hover:not(.is-selected) {
+  background: #0f172a !important;
+  border-color: color-mix(in srgb, var(--theme-primary) 45%, var(--sf-border)) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-plan-card.is-selected {
+  background: color-mix(in srgb, var(--theme-primary) 14%, var(--sf-surface-2)) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-plan-card__icon {
+  background: var(--sf-surface) !important;
+  border-color: var(--sf-border) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-plan-card__size {
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-plan-card__meta {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .storefront-plan-grid-empty {
+  color: var(--sf-text-muted) !important;
+}
+
+.dataverse-widget-container.storefront-night .pagination-btn {
+  background: var(--sf-surface) !important;
+  border-color: var(--sf-border) !important;
+  color: var(--sf-text) !important;
+}
+
+.dataverse-widget-container.storefront-night .pagination-btn:hover:not(:disabled) {
+  background: var(--sf-surface-2) !important;
+}
+
+/* Success modal (portaled) */
+.storefront-night-dialog .storefront-order-success {
+  background: #151d2e !important;
+  border-color: #334155 !important;
+  color: #f1f5f9;
+}
+
+.storefront-night-dialog .storefront-order-success .text-muted-foreground {
+  color: #94a3b8 !important;
+}
+
+.storefront-night-dialog .storefront-order-success .border-y {
+  border-color: #334155 !important;
+}
+
+.storefront-night-dialog .storefront-order-success .bg-muted\/20 {
+  background: rgba(30, 41, 59, 0.6) !important;
+}
+
+.storefront-night-dialog .storefront-order-success .bg-emerald-50 {
+  background: rgba(16, 185, 129, 0.15) !important;
+  color: #6ee7b7 !important;
+}
+
+.storefront-night-dialog .storefront-order-success .bg-amber-50\/80 {
+  background: rgba(245, 158, 11, 0.12) !important;
+}
+
+.storefront-night-dialog .storefront-order-success .border-amber-200\/80,
+.storefront-night-dialog .storefront-order-success .bg-white {
+  background: #1e293b !important;
+  border-color: #475569 !important;
+}
+
+.storefront-night-dialog .storefront-order-success .text-amber-800\/80 {
+  color: #fcd34d !important;
+}
+
+.storefront-night-dialog .storefront-order-success .bg-white\/80 {
+  background: rgba(30, 41, 59, 0.9) !important;
+  color: var(--theme-primary, #f97316) !important;
+}
+
+.storefront-night-dialog .storefront-order-success .from-primary\/10 {
+  --tw-gradient-from: color-mix(in srgb, var(--theme-primary, #f97316) 18%, transparent) !important;
+}
+
+.storefront-night-dialog .storefront-order-success h2,
+.storefront-night-dialog .storefront-order-success .text-foreground {
+  color: #f1f5f9 !important;
+}
+
+/* Quick purchase dialog — night mode (class on #dialogOverlay or ancestor) */
+#dialogOverlay.storefront-night-dialog,
+.storefront-night-dialog#dialogOverlay {
+  --qs-step-bg: #1e293b;
+  --qs-step-border: #334155;
+}
+
+#dialogOverlay.storefront-night-dialog .dialog-content,
+.storefront-night-dialog .dialog-content,
+.storefront-night-dialog #dialogOverlay .dialog-content {
+  background: #151d2e !important;
+  color: #f1f5f9 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .payment-steps,
+.storefront-night-dialog #dialogOverlay .payment-steps {
+  background: var(--qs-step-bg, #1e293b) !important;
+  border-color: var(--qs-step-border, #334155) !important;
+}
+
+#dialogOverlay.storefront-night-dialog .step-indicator.active .step-label,
+.storefront-night-dialog #dialogOverlay .step-indicator.active .step-label {
+  color: #f1f5f9 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .step-indicator:not(.active) .step-label,
+.storefront-night-dialog #dialogOverlay .step-indicator:not(.active) .step-label {
+  color: #94a3b8 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .step-indicator:not(.active) .step-circle,
+.storefront-night-dialog #dialogOverlay .step-indicator:not(.active) .step-circle {
+  background: #0f172a !important;
+  color: #94a3b8 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .step-connector,
+.storefront-night-dialog #dialogOverlay .step-connector {
+  background: #334155 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .form-label,
+.storefront-night-dialog #dialogOverlay .form-label {
+  color: #cbd5e1 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .form-input,
+#dialogOverlay.storefront-night-dialog .form-select,
+.storefront-night-dialog #dialogOverlay .form-input,
+.storefront-night-dialog #dialogOverlay .form-select {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+  color: #f1f5f9 !important;
+  -webkit-text-fill-color: #f1f5f9 !important;
+  color-scheme: dark;
+}
+
+#dialogOverlay.storefront-night-dialog .form-input::placeholder,
+#dialogOverlay.storefront-night-dialog .form-select::placeholder,
+.storefront-night-dialog #dialogOverlay .form-input::placeholder,
+.storefront-night-dialog #dialogOverlay .form-select::placeholder {
+  color: #64748b !important;
+  -webkit-text-fill-color: #64748b !important;
+  opacity: 1;
+}
+
+#dialogOverlay.storefront-night-dialog .form-input-readonly,
+.storefront-night-dialog #dialogOverlay .form-input-readonly {
+  background: #0b1220 !important;
+  color: #94a3b8 !important;
+  -webkit-text-fill-color: #94a3b8 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .afa-phone-prefix,
+.storefront-night-dialog #dialogOverlay .afa-phone-prefix {
+  background: #0b1220 !important;
+  border-color: #334155 !important;
+  color: #94a3b8 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .dialog-footer,
+.storefront-night-dialog #dialogOverlay .dialog-footer {
+  background: #151d2e !important;
+  border-top-color: #334155 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .price-card,
+#dialogOverlay.storefront-night-dialog .price-card--footer,
+.storefront-night-dialog #dialogOverlay .price-card,
+.storefront-night-dialog #dialogOverlay .price-card--footer {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+  color: #f1f5f9 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .price-label,
+.storefront-night-dialog #dialogOverlay .price-label {
+  color: #94a3b8 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .price-currency,
+#dialogOverlay.storefront-night-dialog .price-amount.is-placeholder,
+.storefront-night-dialog #dialogOverlay .price-currency,
+.storefront-night-dialog #dialogOverlay .price-amount.is-placeholder {
+  color: #94a3b8 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .form-field-group-title,
+#dialogOverlay.storefront-night-dialog .form-hint,
+.storefront-night-dialog #dialogOverlay .form-field-group-title,
+.storefront-night-dialog #dialogOverlay .form-hint {
+  color: #94a3b8 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .dialog-cancel-link,
+.storefront-night-dialog #dialogOverlay .dialog-cancel-link {
+  color: #94a3b8 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .purchase-summary-line,
+.storefront-night-dialog #dialogOverlay .purchase-summary-line {
+  color: #cbd5e1 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .storefront-plan-card,
+.storefront-night-dialog #dialogOverlay .storefront-plan-card {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+  color: #f1f5f9 !important;
+}
+
+#dialogOverlay.storefront-night-dialog .storefront-plan-grid__title,
+#dialogOverlay.storefront-night-dialog .storefront-plan-grid__subtitle,
+#dialogOverlay.storefront-night-dialog .storefront-plan-grid-empty,
+.storefront-night-dialog #dialogOverlay .storefront-plan-grid__title,
+.storefront-night-dialog #dialogOverlay .storefront-plan-grid__subtitle,
+.storefront-night-dialog #dialogOverlay .storefront-plan-grid-empty {
+  color: #94a3b8 !important;
+}

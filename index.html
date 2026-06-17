@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Esco Data Service</title>
+    <meta name="description" content="Professional data reselling platform for merchants and partners">
+    <meta name="author" content="Esco Data Service" />
+    <meta name="theme-color" content="#f97316" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- Google Fonts - Sora (display) + Manrope (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+
+    
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Esco Data Service" />
+    <meta property="og:url" content="https://escodataservice.com" />
+    <meta property="og:image" content="https://escodataservice.com/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://escodataservice.com/og-image.jpg">
+
+  <meta property="og:title" content="Esco Data Service">
+  <meta name="twitter:title" content="Esco Data Service">
+  <meta property="og:description" content="Professional data reselling platform for merchants and partners">
+  <meta name="twitter:description" content="Professional data reselling platform for merchants and partners">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <style>
+    #app-splash {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(165deg, #0c0a09 0%, #1c1917 48%, #431407 100%);
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+    #app-splash.app-splash--hide {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    #app-splash .app-splash__card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+      padding: 2rem 2.25rem;
+      border-radius: 1rem;
+      border: 1px solid rgba(249, 115, 22, 0.28);
+      background: rgba(28, 25, 23, 0.92);
+      box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.55);
+    }
+    #app-splash .app-splash__logo {
+      width: 4rem;
+      height: 4rem;
+      border-radius: 9999px;
+      animation: app-splash-pulse 2.4s ease-in-out infinite;
+    }
+    #app-splash .app-splash__title {
+      margin: 0;
+      font-family: "Sora", system-ui, sans-serif;
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: #ffedd5;
+    }
+    #app-splash .app-splash__tagline {
+      margin: 0;
+      font-family: "Manrope", system-ui, sans-serif;
+      font-size: 0.75rem;
+      color: rgba(253, 186, 116, 0.85);
+    }
+    @keyframes app-splash-pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.04); opacity: 0.9; }
+    }
+  </style>
+</head>
+
+  <body>
+    <div id="app-splash" aria-hidden="true">
+      <div class="app-splash__card">
+        <img class="app-splash__logo" src="/favicon.png" alt="" width="64" height="64" />
+        <p class="app-splash__title">King Success</p>
+        <p class="app-splash__tagline">Data Hub</p>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

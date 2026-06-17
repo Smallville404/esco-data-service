@@ -1,0 +1,1 @@
+ALTER TABLE public.afa_orders ADD COLUMN IF NOT EXISTS source text NOT NULL DEFAULT 'agent';

@@ -1,0 +1,10 @@
+# Paste into Hostinger → Websites → Deployments → Environment variables
+# (Import .env or add each line manually — do NOT commit real keys to GitHub)
+
+VITE_SUPABASE_URL=https://REPLACE_ESCO_DATASERVICE_SUPABASE_REF.supabase.co
+VITE_SUPABASE_PUBLISHABLE_KEY=your-anon-key
+VITE_SITE_URL=https://escodataservice.com
+VITE_STOREFRONT_URL=https://escodata.store
+
+# Optional: used by server.js for WhatsApp/Facebook link previews at runtime
+SUPABASE_URL=https://REPLACE_ESCO_DATASERVICE_SUPABASE_REF.supabase.co

@@ -1,0 +1,1 @@
+UPDATE external_api_providers SET status_check_auth_in_query = false WHERE slug = 'brosoleen'
